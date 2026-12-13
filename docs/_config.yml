@@ -1,0 +1,3 @@
+title: livekit-plugins-denoise
+description: Self-hosted noise suppression and echo cancellation for LiveKit SIP agents
+theme: jekyll-theme-minimal
